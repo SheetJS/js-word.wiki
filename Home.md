@@ -1,0 +1,1 @@
+THIS PROJECT IS DEPRECATED!  We merged the entire logic into [js-xlsx](git.io/xlsx).  All future projects should be using it in lieu of js-xls.
